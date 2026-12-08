@@ -32,9 +32,3 @@
 | Commits (at least 5) | 1.`CustomLinkedList.java` 2. `CustomQueue.java` 3. `MinHeap.java` 4. `BinarySearchTree.java` 5. `CustomStack.java` |
 | Pull Request | #__ (reviewed by: ________) |
 | Issues handled | #__, #__ |
-
-## Shared work
-
-- Planning: ________
-- Documentation (README, report, diagram): ________
-- Final demonstration part of each member: ________
