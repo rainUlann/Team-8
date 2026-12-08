@@ -22,7 +22,7 @@
 | Pull Request | #8 (reviewed by: blacklantern1014-star) |
 | Issues handled | #5, #13, #14 |
 
-## LUGO, Justine  (GitHub: @__________)
+## LUGO, Justine  (GitHub: @justine20lugo-cell)
 
 | Item | Details |
 |------|---------|
