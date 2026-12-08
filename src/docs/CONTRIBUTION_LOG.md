@@ -30,5 +30,5 @@
 | Modules completed | `CustomLinkedList`, `CustomStack`, `CustomQueue` , `MinHeap` , `BinarySearchTree` |
 | Tests written | `TestCustomLinkedList`, `TestCustomStack`, `TestCustomQueue`, `TestMinHeap`,`TestBinarySearchTree` |
 | Commits (at least 5) | 1.`CustomLinkedList.java` 2. `CustomQueue.java` 3. `MinHeap.java` 4. `BinarySearchTree.java` 5. `CustomStack.java` |
-| Pull Request | #__ (reviewed by: ________) |
-| Issues handled | #__, #__ |
+| Pull Request | #6 (reviewed by:blacklantern1014-star) |
+| Issues handled | #6, #11 |
