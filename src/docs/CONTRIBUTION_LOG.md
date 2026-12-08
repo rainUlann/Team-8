@@ -28,9 +28,9 @@
 
 | Item | Details |
 |------|---------|
-| Feature | `delivery-graph-menu` |
-| Modules completed | `Graph` (BFS, DFS, shortest distances), `DeliveryPlanner`, `SampleData` (map), `Main` menu, docs |
-| Tests written | `TestGraph`, `TestDeliveryPlanner`, `TestHelper`, `RunAllTests` |
+| Feature | `structures` |
+| Modules completed | `CustomLinkedList, `CustomStack`, `CustomQueue` , `MinHeap` , `BinarySearchTree` |
+| Tests written | `TestCustomLinkedList`, `TestCustomStack`, `TestCustomQueue`, `TestMinHeap`,`TestBinarySearchTree` |
 | Commits (at least 5) | 1. ________ 2. ________ 3. ________ 4. ________ 5. ________ |
 | Pull Request | #__ (reviewed by: ________) |
 | Bugs fixed | ________ |
