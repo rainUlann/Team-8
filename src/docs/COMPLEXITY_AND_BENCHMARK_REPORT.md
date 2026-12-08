@@ -80,9 +80,6 @@ That check is O(n). In a real program you would sort once and skip the repeated 
 6. **Unreachable stops** are skipped and reported instead of being scheduled.
 
 ## 3. Benchmark (sorting)
-
-**How to reproduce:** run `java -cp out Main` and choose option **12**.
-
 **Input conditions (identical for every algorithm):**
 
 - Data type: `Integer[]`, values 0 to 99,999, from `new Random(42)` (fixed seed, so everyone gets the same numbers)
