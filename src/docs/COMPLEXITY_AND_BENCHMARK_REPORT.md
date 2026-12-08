@@ -101,7 +101,7 @@ That check is O(n). In a real program you would sort once and skip the repeated 
 | Reversed | 5,000 | 186.23 | 53.70 | 95.03 | 18.56 | 0.97 |
 | Reversed | 10,000 | 724.66 | 177.19 | 451.63 | 9.57 | 2.06 |
 
-**Analysis:
+Analysis:
 
 On random data, doubling the input from 5,000 to 10,000 items made Bubble Sort about 3.3x slower (157.61 ms to 516.13 ms), Selection Sort about 2.8x slower (64.64 ms to 178.13 ms), and Insertion Sort about 4.1x slower (35.10 ms to 145.39 ms). This is in the range of the roughly 4x growth expected from O(n²) algorithms, although Bubble and Selection came in somewhat under 4x, probably because of timing noise and JIT warm-up. Merge Sort (20.32 ms to 24.31 ms) and Quick Sort (1.82 ms to 2.39 ms) grew only about 1.2x and 1.3x, which is below the slightly-over-2x expected for O(n log n), since at a few milliseconds even small noise changes the ratio a lot.
 
