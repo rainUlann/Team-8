@@ -17,7 +17,7 @@
 |------|---------|
 | Feature | `cart-orders-catalog-delivery-graph` |
 | Modules completed | `ProductCatalog`, `SampleData`, `DeliveryPlanner`, `Cart`, `OrderManager`, `Recommender`, `Graph` |
-| Tests written | `TestLinkedList`, `TestStackAndQueue`, `TestMinHeap`, `TestCartAndOrders`, `TestRecommender` |
+| Tests written | `TestDeliveryPlanner`, `TestGraph`, `TestCatalog`, `TestCartAndOrders`, `TestRecommender` |
 | Commits (at least 5) | 1. ________ 2. ________ 3. ________ 4. ________ 5. ________ |
 | Pull Request | #__ (reviewed by: ________) |
 | Issues handled | #__, #__ |
