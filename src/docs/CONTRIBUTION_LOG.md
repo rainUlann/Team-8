@@ -20,7 +20,7 @@
 | Tests written | `TestDeliveryPlanner`, `TestGraph`, `TestCatalog`, `TestCartAndOrders`, `TestRecommender` |
 | Commits (at least 5) | 1. `Cart.java` 2. `OrderManager.java` 3. `ProductCatalog.java` 4. `Recommender.java` 5. `DeliveryPlanner.java` |
 | Pull Request | #8 (reviewed by: blacklantern1014-star) |
-| Issues handled | #__, #__ |
+| Issues handled | #5, #13, #14 |
 
 ## LUGO, Justine  (GitHub: @__________)
 
