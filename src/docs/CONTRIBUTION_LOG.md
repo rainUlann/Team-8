@@ -21,7 +21,7 @@ Repository link: ______________________________
 | Item | Details |
 |------|---------|
 | Branch | `feature/cart-orders-structures` |
-| Modules completed | `CustomLinkedList`, `CustomStack`, `CustomQueue`, `MinHeap`, `CartItem`, `Cart`, `Order`, `OrderManager`, `Recommender` |
+| Modules completed | `ProductCatalog`, `SampleData`, `DeliveryPlanner`, `Cart`, `OrderManager`, `Recommender`, `Graph` |
 | Tests written | `TestLinkedList`, `TestStackAndQueue`, `TestMinHeap`, `TestCartAndOrders`, `TestRecommender` |
 | Commits (at least 5) | 1. ________ 2. ________ 3. ________ 4. ________ 5. ________ |
 | Pull Request | #__ (reviewed by: ________) |
