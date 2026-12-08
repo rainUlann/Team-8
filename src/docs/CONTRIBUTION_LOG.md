@@ -8,7 +8,7 @@ Repository link: ______________________________
 
 | Item | Details |
 |------|---------|
-| Features | `catalog-search-sorting` |
+| Feature | `catalog-search-sorting` |
 | Modules completed | `Product`, `ProductCatalog`, `BinarySearchTree`, `Sorting`, `Searching`, `Benchmark`, `SampleData` (products) |
 | Tests written | `TestBST`, `TestCatalog`, `TestSorting`, `TestSearching` |
 | Commits (at least 5) | 1. ________ 2. ________ 3. ________ 4. ________ 5. ________ |
@@ -20,7 +20,7 @@ Repository link: ______________________________
 
 | Item | Details |
 |------|---------|
-| Features | `cart-orders-structures` |
+| Feature | `cart-orders-structures` |
 | Modules completed | `ProductCatalog`, `SampleData`, `DeliveryPlanner`, `Cart`, `OrderManager`, `Recommender`, `Graph` |
 | Tests written | `TestLinkedList`, `TestStackAndQueue`, `TestMinHeap`, `TestCartAndOrders`, `TestRecommender` |
 | Commits (at least 5) | 1. ________ 2. ________ 3. ________ 4. ________ 5. ________ |
@@ -32,7 +32,7 @@ Repository link: ______________________________
 
 | Item | Details |
 |------|---------|
-| Features | `delivery-graph-menu` |
+| Feature | `delivery-graph-menu` |
 | Modules completed | `Graph` (BFS, DFS, shortest distances), `DeliveryPlanner`, `SampleData` (map), `Main` menu, docs |
 | Tests written | `TestGraph`, `TestDeliveryPlanner`, `TestHelper`, `RunAllTests` |
 | Commits (at least 5) | 1. ________ 2. ________ 3. ________ 4. ________ 5. ________ |
