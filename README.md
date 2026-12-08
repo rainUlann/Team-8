@@ -39,8 +39,7 @@ System developed using Java.
 - Nearest Neighbor Heuristic
 
 ## Technologies
-- Java (JDK 11 or later)
-- Git
+- Java
 - GitHub
 
 ## How to Run
