@@ -98,15 +98,15 @@ That check is O(n). In a real program you would sort once and skip the repeated 
 
 | Condition | Size | Bubble | Selection | Insertion | Merge | Quick |
 |-----------|------|--------|-----------|-----------|-------|-------|
-| Random | 1,000 | | | | | |
-| Random | 5,000 | | | | | |
-| Random | 10,000 | | | | | |
-| Already sorted | 1,000 | | | | | |
-| Already sorted | 5,000 | | | | | |
-| Already sorted | 10,000 | | | | | |
-| Reversed | 1,000 | | | | | |
-| Reversed | 5,000 | | | | | |
-| Reversed | 10,000 | | | | | |
+| Random | 1,000 | 10.51 | 3.14 | 4.41 | 3.58 | 0.35 |
+| Random | 5,000 | 157.61 | 64.64 | 35.10 | 20.32 | 1.82|
+| Random | 10,000 | 516.13 | 178.13 | 145.39 | 24.31 | 2.39 |
+| Already sorted | 1,000 | 0.02 | 2.21 | 0.04 | 0.56 | 0.11 |
+| Already sorted | 5,000 | 0.03 | 39.85 | 0.05 | 14.11 | 0.98 |
+| Already sorted | 10,000 | 0.07 | 178.84 | 0.18 | 34.08 | 2.52 |
+| Reversed | 1,000 | 7.34 | 1.65 | 4.18 | 3.31 | 0.17 |
+| Reversed | 5,000 | 186.23 | 53.70 | 95.03 | 18.56 | 0.97 |
+| Reversed | 10,000 | 724.66 | 177.19 | 451.63 | 9.57 | 2.06 |
 
 **Analysis (write 4-6 sentences in your own words).** Things to discuss:
 
