@@ -1,9 +1,5 @@
 # Contribution Log
 
-Fill this in as you work. Copy the commit messages from `git log --oneline` and the PR links from GitHub.
-
-Repository link: ______________________________
-
 ## ORDIZ, Zyra Dorothy  (GitHub: @__________)
 
 | Item | Details |
