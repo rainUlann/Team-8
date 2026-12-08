@@ -11,15 +11,15 @@
 | Pull Request | #17 (reviewed by: rainUlann) |
 | Issues handled | #12, #3 |
 
-## BARING, Rain Andrei  (GitHub: @________)
+## BARING, Rain Andrei  (GitHub: @rainUlann)
 
 | Item | Details |
 |------|---------|
 | Feature | `cart-orders-catalog-delivery-graph` |
 | Modules completed | `ProductCatalog`, `SampleData`, `DeliveryPlanner`, `Cart`, `OrderManager`, `Recommender`, `Graph` |
 | Tests written | `TestDeliveryPlanner`, `TestGraph`, `TestCatalog`, `TestCartAndOrders`, `TestRecommender` |
-| Commits (at least 5) | 1. ________ 2. ________ 3. ________ 4. ________ 5. ________ |
-| Pull Request | #__ (reviewed by: ________) |
+| Commits (at least 5) | 1. `Cart.java` 2. `OrderManager.java` 3. `ProductCatalog.java` 4. `Recommender.java` 5. `DeliveryPlanner.java` |
+| Pull Request | #8 (reviewed by: blacklantern1014-star) |
 | Issues handled | #__, #__ |
 
 ## LUGO, Justine  (GitHub: @__________)
