@@ -92,10 +92,6 @@ That check is O(n). In a real program you would sort once and skip the repeated 
 - A warm-up run happens first; each time is the **average of 3 runs** in milliseconds
 - Every result is checked to be sorted (the program stops with an error if an algorithm is wrong)
 
-**Computer used:** CPU: ________  RAM: ________  OS: ________  Java version: ________
-
-**Measured results (ms)** – paste your own numbers from option 12:
-
 | Condition | Size | Bubble | Selection | Insertion | Merge | Quick |
 |-----------|------|--------|-----------|-----------|-------|-------|
 | Random | 1,000 | 10.51 | 3.14 | 4.41 | 3.58 | 0.35 |
