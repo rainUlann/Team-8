@@ -1,5 +1,11 @@
 # System / Class Diagram
 
+Visualization:
+<img width="2720" height="2660" alt="ecommerce_system_folder_diagram" src="https://github.com/user-attachments/assets/05d79060-9b42-4f8f-811e-67959ec0c18a" />
+
+
+Class Diagram:
+
 ```mermaid
 classDiagram
     class Main {
