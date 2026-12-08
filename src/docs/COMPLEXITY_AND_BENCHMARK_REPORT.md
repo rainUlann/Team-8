@@ -101,10 +101,10 @@ That check is O(n). In a real program you would sort once and skip the repeated 
 | Reversed | 5,000 | 186.23 | 53.70 | 95.03 | 18.56 | 0.97 |
 | Reversed | 10,000 | 724.66 | 177.19 | 451.63 | 9.57 | 2.06 |
 
-**Analysis (write 4-6 sentences in your own words).** Things to discuss:
+**Analysis:
 
-- When the size goes from 5,000 to 10,000 (2x), roughly how much slower do Bubble/Selection/Insertion get? (About 4x if they are O(n^2).) And Merge/Quick? (Slightly more than 2x if they are O(n log n).)
-- Why are Bubble and Insertion almost instant on **already sorted** data, but Selection is not? (Bubble has an early exit; Insertion does no shifting; Selection always scans everything.)
-- Which algorithm was fastest on random data, and which was slowest? Does this match the Big-O table above?
-- Why can timings differ between runs and between computers? (JIT compilation, other programs running, CPU speed.)
-- A single benchmark run is not a proof; Big-O describes how time *grows*, not exact milliseconds.
+On random data, doubling the input from 5,000 to 10,000 items made Bubble Sort about 3.3x slower (157.61 ms to 516.13 ms), Selection Sort about 2.8x slower (64.64 ms to 178.13 ms), and Insertion Sort about 4.1x slower (35.10 ms to 145.39 ms). This is in the range of the roughly 4x growth expected from O(n²) algorithms, although Bubble and Selection came in somewhat under 4x, probably because of timing noise and JIT warm-up. Merge Sort (20.32 ms to 24.31 ms) and Quick Sort (1.82 ms to 2.39 ms) grew only about 1.2x and 1.3x, which is below the slightly-over-2x expected for O(n log n), since at a few milliseconds even small noise changes the ratio a lot.
+
+On already sorted data with 10,000 items, Bubble Sort (0.07 ms) and Insertion Sort (0.18 ms) were almost instant. Bubble Sort stops early when a pass makes no swaps, and Insertion Sort finds every item already in place, so it does no shifting. Selection Sort still took 178.84 ms because it always scans the whole remaining array to find the smallest item, whether or not the data is sorted.
+
+On random data, Quick Sort was the fastest (2.39 ms at 10,000 items) and Bubble Sort was the slowest (516.13 ms), which matches the Big-O table: O(n log n) on average for Quick Sort against O(n²) for Bubble Sort. Timings can differ between runs and computers because of Java's JIT compilation, other programs running, and CPU speed. One sign of this in our table is that Merge Sort on reversed data was faster at 10,000 items (9.57 ms) than at 5,000 items (18.56 ms), which Big-O alone could not predict. A single benchmark run is therefore not a proof. Big-O describes how running time grows as the input grows, not the exact milliseconds.
