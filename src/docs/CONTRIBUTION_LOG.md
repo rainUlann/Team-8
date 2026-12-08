@@ -7,7 +7,7 @@
 | Feature | `catalog-search-sorting` |
 | Modules completed | `Product`, `ProductCatalog`, `BinarySearchTree`, `Sorting`, `Searching`, `Benchmark`, `SampleData` (products) |
 | Tests written | `TestBST`, `TestCatalog`, `TestSorting`, `TestSearching` |
-| Commits (at least 5) | 1. Sorting.java 2. Benchmark.java 3. Product.java 4. Sorting.java 5. SampleData.java |
+| Commits (at least 5) | 1. `Sorting.java` 2. `Benchmark.java` 3. `Product.java` 4. `Sorting.java` 5. `SampleData.java` |
 | Pull Request | #17 (reviewed by: rainUlann) |
 | Issues handled | #12, #3 |
 
