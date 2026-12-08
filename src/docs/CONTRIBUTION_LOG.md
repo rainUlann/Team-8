@@ -9,7 +9,7 @@
 | Tests written | `TestBST`, `TestCatalog`, `TestSorting`, `TestSearching` |
 | Commits (at least 5) | 1. Sorting.java 2. Benchmark.java 3. Product.java 4. Sorting.java 5. SampleData.java |
 | Pull Request | #__ (reviewed by: ________) |
-| Issues handled | #__, #__ |
+| Issues handled | #12, #3 |
 
 ## BARING, Rain Andrei  (GitHub: @________)
 
