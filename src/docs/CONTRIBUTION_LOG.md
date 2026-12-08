@@ -12,11 +12,11 @@
 | Bugs fixed | ________ |
 | Issues handled | #__, #__ |
 
-## BARING, Rain Andrei  (GitHub: @__________)
+## BARING, Rain Andrei  (GitHub: @________)
 
 | Item | Details |
 |------|---------|
-| Feature | `cart-orders-structures` |
+| Feature | `cart-orders-catalog-delivery-graph` |
 | Modules completed | `ProductCatalog`, `SampleData`, `DeliveryPlanner`, `Cart`, `OrderManager`, `Recommender`, `Graph` |
 | Tests written | `TestLinkedList`, `TestStackAndQueue`, `TestMinHeap`, `TestCartAndOrders`, `TestRecommender` |
 | Commits (at least 5) | 1. ________ 2. ________ 3. ________ 4. ________ 5. ________ |
