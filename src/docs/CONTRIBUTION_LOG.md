@@ -1,6 +1,6 @@
 # Contribution Log
 
-## ORDIZ, Zyra Dorothy  (GitHub: @__________)
+## ORDIZ, Zyra Dorothy  (GitHub: @blacklantern1014-star)
 
 | Item | Details |
 |------|---------|
